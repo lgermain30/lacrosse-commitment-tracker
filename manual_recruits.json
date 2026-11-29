@@ -2,6 +2,18 @@
   "recruits": [
     {
       "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Finn Winke",
+      "college": "Providence",
+      "position": "Defense",
+      "clubTeam": "Team MN 2028",
+      "highSchool": "Mahtomedi",
+      "state": "MN",
+      "commitmentDate": "2026-11-25"
+    },
+    {
+      "gender": "Boys",
       "class": "2027",
       "division": "D1",
       "playerName": "Kingston Hebner",
