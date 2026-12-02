@@ -1,6 +1,30 @@
 {
   "recruits": [
     {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Braxton Payne",
+      "college": "Stony Brook",
+      "position": "Middie",
+      "clubTeam": "",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-02"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Grant Woolcock",
+      "college": "Christopher Newport",
+      "position": "Middie",
+      "clubTeam": "DC Express 2028 Black",
+      "highSchool": "Lightridge",
+      "state": "VA",
+      "commitmentDate": "2026-12-01"
+    },
+    {
       "gender": "Girls",
       "class": "2027",
       "division": "D1",
