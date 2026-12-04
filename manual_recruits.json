@@ -1,6 +1,78 @@
 {
   "recruits": [
     {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Catherine Schuemann",
+      "college": "Franklin & Marshall",
+      "position": "Defense",
+      "clubTeam": "Capital 2028 Orange",
+      "highSchool": "St Stephen St Agnes",
+      "state": "VA",
+      "commitmentDate": "2026-12-02"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D2",
+      "playerName": "Isabella Parlante",
+      "college": "Rollins",
+      "position": "Attack",
+      "clubTeam": "Integrity 2028 Green",
+      "highSchool": "Crofton",
+      "state": "MD",
+      "commitmentDate": "2026-11-25"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Blake Wilson",
+      "college": "Dickinson",
+      "position": "Goalie",
+      "clubTeam": "Eclipse Navy 2028",
+      "highSchool": "Darien",
+      "state": "CT",
+      "commitmentDate": "2026-12-03"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Jude Abey",
+      "college": "York",
+      "position": "Defense",
+      "clubTeam": "Team 91 Annapolis 2028",
+      "highSchool": "Chesapeake-AA",
+      "state": "MD",
+      "commitmentDate": "2026-12-03"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Grant Murray",
+      "college": "Christopher Newport",
+      "position": "Attack",
+      "clubTeam": "Team 91 Carolina 2028",
+      "highSchool": "Apex Friendship",
+      "state": "NC",
+      "commitmentDate": "2026-12-03"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Braiden Duck",
+      "college": "York",
+      "position": "Middie",
+      "clubTeam": "West Coast Starz 2028 Navy",
+      "highSchool": "Brophy Prep",
+      "state": "AZ",
+      "commitmentDate": "2026-11-24"
+    },
+    {
       "gender": "Boys",
       "class": "2028",
       "division": "D1",
