@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T12:19:31.984Z",
+  "generatedAt": "2026-12-04T14:26:58.661Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10110,
+  "count": 10109,
   "recruits": [
     {
       "gender": "Boys",
@@ -32533,18 +32533,6 @@
       "clubTeam": "",
       "highSchool": "Notre Dame-Green Bay",
       "state": "WI",
-      "commitmentDate": "2026-02-22"
-    },
-    {
-      "gender": "Boys",
-      "class": "2027",
-      "division": "",
-      "playerName": "Cheytan Pazienza",
-      "college": "Mount St. Mary's",
-      "position": "Attack",
-      "clubTeam": "Silverbacks 2027",
-      "highSchool": "Louisville Trinity",
-      "state": "KY",
       "commitmentDate": "2026-02-22"
     },
     {
