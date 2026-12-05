@@ -1,6 +1,18 @@
 {
   "recruits": [
     {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D1",
+      "playerName": "Harrison Brown",
+      "college": "SMU",
+      "position": "Attack",
+      "clubTeam": "Mad Dog National 2027 Black",
+      "highSchool": "Highland Park",
+      "state": "TX",
+      "commitmentDate": "2026-12-04"
+    },
+    {
       "gender": "Girls",
       "class": "2028",
       "division": "D3",
@@ -2896,7 +2908,7 @@
       "gender": "Girls",
       "class": "2028",
       "division": "D1",
-      "playerName": "Zo\u00eb Payne",
+      "playerName": "Zoë Payne",
       "college": "James Madison",
       "position": "Defense",
       "clubTeam": "Alliance National 2028",
