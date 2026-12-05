@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-04T14:26:58.661Z",
+  "generatedAt": "2026-12-05T12:22:36.040Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10109,
+  "count": 10110,
   "recruits": [
+    {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D1",
+      "playerName": "Harrison Brown",
+      "college": "SMU",
+      "position": "Attack",
+      "clubTeam": "Mad Dog National 2027 Black",
+      "highSchool": "Highland Park",
+      "state": "TX",
+      "commitmentDate": "2026-12-04"
+    },
     {
       "gender": "Boys",
       "class": "2028",
