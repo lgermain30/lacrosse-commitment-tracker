@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-05T14:52:10.892Z",
+  "generatedAt": "2026-12-06T12:19:54.377Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10110,
+  "count": 10118,
   "recruits": [
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Harper Tillman",
+      "college": "Austin Peay",
+      "position": "Middie",
+      "clubTeam": "Team 91 Colorado 2028 Grit",
+      "highSchool": "Colorado Academy",
+      "state": "CO",
+      "commitmentDate": "2026-12-05"
+    },
     {
       "gender": "Boys",
       "class": "2027",
@@ -14,6 +26,42 @@
       "highSchool": "Highland Park",
       "state": "TX",
       "commitmentDate": "2026-12-04"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Alex Winter",
+      "college": "Iona",
+      "position": "Attack",
+      "clubTeam": "Team 91 CO 2028 Rage",
+      "highSchool": "Lakewood",
+      "state": "CO",
+      "commitmentDate": "2026-12-03"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Dillon Sykes",
+      "college": "Lafayette",
+      "position": "Attack",
+      "clubTeam": "Hilltop 2028",
+      "highSchool": "Iona Prep",
+      "state": "NY",
+      "commitmentDate": "2026-12-03"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Thayer Got",
+      "college": "Lafayette",
+      "position": "SSDM",
+      "clubTeam": "3d New England 2028 White",
+      "highSchool": "Tabor Academy",
+      "state": "MA",
+      "commitmentDate": "2026-12-03"
     },
     {
       "gender": "Boys",
@@ -52,6 +100,18 @@
       "commitmentDate": "2026-12-03"
     },
     {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Max Teti",
+      "college": "Merrimack",
+      "position": "Defense",
+      "clubTeam": "Philadelphia Freedom 2028 Red",
+      "highSchool": "Downingtown West",
+      "state": "PA",
+      "commitmentDate": "2026-12-02"
+    },
+    {
       "gender": "Girls",
       "class": "2028",
       "division": "D3",
@@ -74,6 +134,18 @@
       "highSchool": "",
       "state": "",
       "commitmentDate": "2026-12-02"
+    },
+    {
+      "gender": "Girls",
+      "class": "2027",
+      "division": "D1",
+      "playerName": "Rhea Parcover",
+      "college": "Rider",
+      "position": "Defense",
+      "clubTeam": "Hero's 2027 White",
+      "highSchool": "Our Lady of Good Counsel",
+      "state": "MD",
+      "commitmentDate": "2026-12-01"
     },
     {
       "gender": "Boys",
@@ -254,6 +326,18 @@
       "highSchool": "Haverford School",
       "state": "PA",
       "commitmentDate": "2026-11-22"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Colton Arezzi",
+      "college": "York",
+      "position": "Attack",
+      "clubTeam": "Team 11 2028",
+      "highSchool": "Parkland",
+      "state": "PA",
+      "commitmentDate": "2026-11-21"
     },
     {
       "gender": "Boys",
@@ -998,6 +1082,18 @@
       "highSchool": "IMG National",
       "state": "FL",
       "commitmentDate": "2026-11-10"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Claire Dello-Iacono",
+      "college": "American",
+      "position": "Defense",
+      "clubTeam": "",
+      "highSchool": "Huntington",
+      "state": "NY",
+      "commitmentDate": "2026-11-09"
     },
     {
       "gender": "Girls",
