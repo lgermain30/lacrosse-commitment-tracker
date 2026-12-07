@@ -1,8 +1,32 @@
 {
-  "generatedAt": "2026-12-06T14:50:52.285Z",
+  "generatedAt": "2026-12-07T12:19:51.356Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10118,
+  "count": 10122,
   "recruits": [
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Evan Walton",
+      "college": "Hampton",
+      "position": "Defense",
+      "clubTeam": "Next Level 2028 Blue",
+      "highSchool": "St. Albans",
+      "state": "DC",
+      "commitmentDate": "2026-12-05"
+    },
+    {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D1",
+      "playerName": "Nikolas Mundy",
+      "college": "Fairfield",
+      "position": "Middie",
+      "clubTeam": "Next Level 2027 Blue",
+      "highSchool": "Georgetown Prep",
+      "state": "MD",
+      "commitmentDate": "2026-12-05"
+    },
     {
       "gender": "Girls",
       "class": "2028",
@@ -26,6 +50,18 @@
       "highSchool": "Highland Park",
       "state": "TX",
       "commitmentDate": "2026-12-04"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Jack Redfern",
+      "college": "Binghamton",
+      "position": "Middie",
+      "clubTeam": "NH Tomahawks 2028 Purple",
+      "highSchool": "Bishop Guertin",
+      "state": "NH",
+      "commitmentDate": "2026-12-03"
     },
     {
       "gender": "Boys",
@@ -98,6 +134,18 @@
       "highSchool": "Apex Friendship",
       "state": "NC",
       "commitmentDate": "2026-12-03"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Lillian Wellard",
+      "college": "Mount St. Mary's",
+      "position": "Goalie",
+      "clubTeam": "M&D 2028 Black",
+      "highSchool": "St Mary's Annapolis",
+      "state": "MD",
+      "commitmentDate": "2026-12-02"
     },
     {
       "gender": "Boys",
