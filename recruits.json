@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T12:21:45.908Z",
+  "generatedAt": "2026-12-09T12:48:54.782Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10140,
+  "count": 10141,
   "recruits": [
     {
       "gender": "Boys",
@@ -950,6 +950,18 @@
       "highSchool": "Paul VI",
       "state": "VA",
       "commitmentDate": "2026-11-17"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Julia Velez",
+      "college": "New Paltz",
+      "position": "Defense",
+      "clubTeam": "",
+      "highSchool": "Locust Valley",
+      "state": "NY",
+      "commitmentDate": "2026-11-16"
     },
     {
       "gender": "Boys",
