@@ -3,6 +3,18 @@
     {
       "gender": "Girls",
       "class": "2028",
+      "division": "D3",
+      "playerName": "Julia Velez",
+      "college": "New Paltz",
+      "position": "Defense",
+      "clubTeam": "",
+      "highSchool": "Locust Valley",
+      "state": "NY",
+      "commitmentDate": "2026-11-16"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
       "division": "D1",
       "playerName": "Isabelle Jones",
       "college": "Detroit Mercy",
