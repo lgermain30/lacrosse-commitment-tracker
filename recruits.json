@@ -1,8 +1,32 @@
 {
-  "generatedAt": "2026-12-08T17:24:23.820Z",
+  "generatedAt": "2026-12-09T12:21:45.908Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10136,
+  "count": 10140,
   "recruits": [
+    {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D3",
+      "playerName": "Tyler Napolilli",
+      "college": "Christopher Newport",
+      "position": "Attack",
+      "clubTeam": "Team 91 CO 2027 Freeze",
+      "highSchool": "Arapahoe",
+      "state": "CO",
+      "commitmentDate": "2026-12-08"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Matthew Corrado",
+      "college": "Villanova",
+      "position": "Goalie",
+      "clubTeam": "",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-07"
+    },
     {
       "gender": "Boys",
       "class": "2028",
@@ -88,6 +112,18 @@
       "commitmentDate": "2026-12-06"
     },
     {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Isabelle Jones",
+      "college": "Detroit Mercy",
+      "position": "Middie",
+      "clubTeam": "Second City 2028",
+      "highSchool": "Carmel Catholic",
+      "state": "IL",
+      "commitmentDate": "2026-12-05"
+    },
+    {
       "gender": "Boys",
       "class": "2028",
       "division": "D3",
@@ -134,6 +170,18 @@
       "highSchool": "Colorado Academy",
       "state": "CO",
       "commitmentDate": "2026-12-05"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Emily Tapley",
+      "college": "VCU",
+      "position": "Attack",
+      "clubTeam": "",
+      "highSchool": "Patterson Mill",
+      "state": "MD",
+      "commitmentDate": "2026-12-04"
     },
     {
       "gender": "Boys",
