@@ -1,6 +1,18 @@
 {
   "recruits": [
     {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D1",
+      "playerName": "Clay Barkimer",
+      "college": "Le Moyne",
+      "position": "Attack",
+      "clubTeam": "",
+      "highSchool": "Milford",
+      "state": "OH",
+      "commitmentDate": "2026-12-06"
+    },
+    {
       "gender": "Girls",
       "class": "2028",
       "division": "D3",
