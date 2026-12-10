@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T19:37:10.028Z",
+  "generatedAt": "2026-12-10T12:20:42.506Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10141,
+  "count": 10142,
   "recruits": [
     {
       "gender": "Boys",
@@ -62,6 +62,18 @@
       "highSchool": "St Anne's-Belfield",
       "state": "VA",
       "commitmentDate": "2026-12-07"
+    },
+    {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D1",
+      "playerName": "Clay Barkimer",
+      "college": "Le Moyne",
+      "position": "Attack",
+      "clubTeam": "",
+      "highSchool": "Milford",
+      "state": "OH",
+      "commitmentDate": "2026-12-06"
     },
     {
       "gender": "Boys",
