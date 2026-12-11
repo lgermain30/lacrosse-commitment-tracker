@@ -1,6 +1,102 @@
 {
   "recruits": [
     {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Lucy Besaw",
+      "college": "William Smith",
+      "position": "Attack",
+      "clubTeam": "Monster Elite 2028 Purple",
+      "highSchool": "Victor",
+      "state": "NY",
+      "commitmentDate": "2026-12-08"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Josephine Marsh",
+      "college": "American",
+      "position": "Middie",
+      "clubTeam": "",
+      "highSchool": "Battlefield",
+      "state": "VA",
+      "commitmentDate": "2026-12-07"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Lauren Connell",
+      "college": "Cal Berkeley",
+      "position": "Goalie",
+      "clubTeam": "",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-04"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Cian Stork",
+      "college": "Stevenson",
+      "position": "Middie",
+      "clubTeam": "NJ Riot 2028 Chaos",
+      "highSchool": "Immaculata",
+      "state": "NJ",
+      "commitmentDate": "2026-12-10"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Michael Marino",
+      "college": "Dickinson",
+      "position": "Middie",
+      "clubTeam": "Mad Dog National 2028 Gold",
+      "highSchool": "Rumson-Fair Haven",
+      "state": "NJ",
+      "commitmentDate": "2026-12-09"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Oliver Cronin",
+      "college": "Skidmore",
+      "position": "Middie",
+      "clubTeam": "",
+      "highSchool": "Ridgefield",
+      "state": "CT",
+      "commitmentDate": "2026-12-08"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Conor Joyce",
+      "college": "Brown",
+      "position": "Attack",
+      "clubTeam": "Prime Time 2028",
+      "highSchool": "Greenwich Country Day",
+      "state": "CT",
+      "commitmentDate": "2026-12-08"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Austin Price",
+      "college": "UMass Lowell",
+      "position": "Defense",
+      "clubTeam": "West Coast Starz 2028 Navy",
+      "highSchool": "Woodlands II",
+      "state": "TX",
+      "commitmentDate": "2026-12-04"
+    },
+    {
       "gender": "Boys",
       "class": "2027",
       "division": "D1",
