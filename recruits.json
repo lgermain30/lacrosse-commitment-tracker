@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T22:37:31.064Z",
+  "generatedAt": "2026-12-12T12:20:13.584Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10150,
+  "count": 10152,
   "recruits": [
     {
       "gender": "Boys",
@@ -26,6 +26,18 @@
       "highSchool": "Rumson-Fair Haven",
       "state": "NJ",
       "commitmentDate": "2026-12-09"
+    },
+    {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D3",
+      "playerName": "AJ Hatfield",
+      "college": "Vassar",
+      "position": "LSM",
+      "clubTeam": "Honey National 2027",
+      "highSchool": "Shelton",
+      "state": "CT",
+      "commitmentDate": "2026-12-08"
     },
     {
       "gender": "Girls",
@@ -134,6 +146,18 @@
       "highSchool": "St Anne's-Belfield",
       "state": "VA",
       "commitmentDate": "2026-12-07"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Grace Anne Cunningham",
+      "college": "Duquesne",
+      "position": "Goalie",
+      "clubTeam": "",
+      "highSchool": "St. Anthony's",
+      "state": "NY",
+      "commitmentDate": "2026-12-06"
     },
     {
       "gender": "Boys",
