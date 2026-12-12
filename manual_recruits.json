@@ -3,6 +3,30 @@
     {
       "gender": "Girls",
       "class": "2028",
+      "division": "D1",
+      "playerName": "Grace Anne Cunningham",
+      "college": "Duquesne",
+      "position": "Goalie",
+      "clubTeam": "",
+      "highSchool": "St. Anthony's",
+      "state": "NY",
+      "commitmentDate": "2026-12-06"
+    },
+    {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D3",
+      "playerName": "AJ Hatfield",
+      "college": "Vassar",
+      "position": "LSM",
+      "clubTeam": "Honey National 2027",
+      "highSchool": "Shelton",
+      "state": "CT",
+      "commitmentDate": "2026-12-08"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
       "division": "D3",
       "playerName": "Lucy Besaw",
       "college": "William Smith",
