@@ -1,8 +1,68 @@
 {
-  "generatedAt": "2026-12-12T21:13:22.064Z",
+  "generatedAt": "2026-12-13T12:20:27.218Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10152,
+  "count": 10157,
   "recruits": [
+    {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D3",
+      "playerName": "Brendan Sommer",
+      "college": "Middlebury",
+      "position": "Middie",
+      "clubTeam": "BBL Elite 2027 Black",
+      "highSchool": "Delbarton",
+      "state": "NJ",
+      "commitmentDate": "2026-12-12"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Kiley Barry",
+      "college": "Lindenwood",
+      "position": "Attack",
+      "clubTeam": "Tradition 2028",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-11"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Kaleb Shaw",
+      "college": "Sacred Heart",
+      "position": "Defense",
+      "clubTeam": "3d New England 2028 Red",
+      "highSchool": "Holderness",
+      "state": "NH",
+      "commitmentDate": "2026-12-11"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Dylan McCarthy",
+      "college": "Queens",
+      "position": "Defense",
+      "clubTeam": "Tri State 2028",
+      "highSchool": "Don Bosco Prep",
+      "state": "NJ",
+      "commitmentDate": "2026-12-10"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Jackson Cairl",
+      "college": "Sacred Heart",
+      "position": "Middie",
+      "clubTeam": "Prime Time 2028",
+      "highSchool": "Trinity-Pawling",
+      "state": "NY",
+      "commitmentDate": "2026-12-10"
+    },
     {
       "gender": "Boys",
       "class": "2028",
