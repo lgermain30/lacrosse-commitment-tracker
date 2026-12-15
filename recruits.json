@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T23:50:15.659Z",
+  "generatedAt": "2026-12-15T12:20:35.213Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10159,
+  "count": 10160,
   "recruits": [
     {
       "gender": "Boys",
@@ -26,6 +26,18 @@
       "highSchool": "IMG National",
       "state": "FL",
       "commitmentDate": "2026-12-13"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Wyatt Wood",
+      "college": "Providence",
+      "position": "SSDM",
+      "clubTeam": "Mad Dog National 2028 Black",
+      "highSchool": "Valor Christian",
+      "state": "CO",
+      "commitmentDate": "2026-12-12"
     },
     {
       "gender": "Boys",
