@@ -1,8 +1,32 @@
 {
-  "generatedAt": "2026-12-16T01:42:41.706Z",
+  "generatedAt": "2026-12-16T12:20:53.342Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10160,
+  "count": 10163,
   "recruits": [
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Jameson Durst",
+      "college": "York",
+      "position": "FOGO",
+      "clubTeam": "Team 91 Maryland 2028",
+      "highSchool": "Liberty",
+      "state": "MD",
+      "commitmentDate": "2026-12-14"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D2",
+      "playerName": "Miles Parker",
+      "college": "Northwood",
+      "position": "Goalie",
+      "clubTeam": "Omnia 2028",
+      "highSchool": "Grandville",
+      "state": "MI",
+      "commitmentDate": "2026-12-14"
+    },
     {
       "gender": "Boys",
       "class": "2028",
@@ -74,6 +98,18 @@
       "highSchool": "Holderness",
       "state": "NH",
       "commitmentDate": "2026-12-11"
+    },
+    {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D3",
+      "playerName": "Connor Smith",
+      "college": "Mount Union",
+      "position": "Attack",
+      "clubTeam": "",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-10"
     },
     {
       "gender": "Boys",
