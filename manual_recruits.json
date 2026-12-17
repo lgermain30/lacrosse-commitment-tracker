@@ -1,6 +1,54 @@
 {
   "recruits": [
     {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Tess Beaudet",
+      "college": "Scranton",
+      "position": "Defense",
+      "clubTeam": "",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-06"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Nella Biesiada",
+      "college": "William Smith",
+      "position": "Defense",
+      "clubTeam": "",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-05"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Lauren Connell",
+      "college": "California",
+      "position": "Goalie",
+      "clubTeam": "",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-04"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Nora Boardman",
+      "college": "VCU",
+      "position": "Attack",
+      "clubTeam": "Freestyle 2028",
+      "highSchool": "Mount Paran Christian",
+      "state": "GA",
+      "commitmentDate": "2026-11-23"
+    },
+    {
       "gender": "Boys",
       "class": "2028",
       "division": "D1",
