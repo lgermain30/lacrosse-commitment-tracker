@@ -1,8 +1,92 @@
 {
-  "generatedAt": "2026-12-17T12:02:31.035Z",
+  "generatedAt": "2026-12-17T12:23:18.713Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10163,
+  "count": 10171,
   "recruits": [
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Rhett Davis",
+      "college": "Wagner",
+      "position": "Middie",
+      "clubTeam": "Express North 2028 Grey",
+      "highSchool": "Fairfield-Ludlowe",
+      "state": "CT",
+      "commitmentDate": "2026-12-15"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Mason Walenta",
+      "college": "Yale",
+      "position": "Middie",
+      "clubTeam": "NH Tomahawks 2028 Purple",
+      "highSchool": "New Hampton",
+      "state": "NH",
+      "commitmentDate": "2026-12-15"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Lucas Chang",
+      "college": "Villanova",
+      "position": "Attack",
+      "clubTeam": "Next Level 2028 Blue",
+      "highSchool": "Gonzaga",
+      "state": "DC",
+      "commitmentDate": "2026-12-15"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Kyle Tomlinson",
+      "college": "Merrimack",
+      "position": "FOGO",
+      "clubTeam": "BBL Shore 2028",
+      "highSchool": "Shawnee",
+      "state": "NJ",
+      "commitmentDate": "2026-12-15"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Xavier Alford",
+      "college": "Lynchburg",
+      "position": "Middie",
+      "clubTeam": "DC Express 2028 Black",
+      "highSchool": "Yorktown",
+      "state": "VA",
+      "commitmentDate": "2026-12-15"
+    },
+    {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D3",
+      "playerName": "John Michael Melkon",
+      "college": "MIT",
+      "position": "Goalie",
+      "clubTeam": "Mad Dog East Elite 2027",
+      "highSchool": "Avon Old Farms",
+      "state": "CT",
+      "commitmentDate": "2026-12-15"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Will Alberts",
+      "college": "Clarkson",
+      "position": "SSDM",
+      "clubTeam": "",
+      "highSchool": "Lawrence Academy",
+      "state": "MA",
+      "commitmentDate": "2026-12-15"
+    },
     {
       "gender": "Boys",
       "class": "2028",
@@ -50,6 +134,18 @@
       "highSchool": "IMG National",
       "state": "FL",
       "commitmentDate": "2026-12-13"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "James Simonetti",
+      "college": "Catholic",
+      "position": "FOGO",
+      "clubTeam": "Ascent Nationals 2028",
+      "highSchool": "Springside Chestnut",
+      "state": "PA",
+      "commitmentDate": "2026-12-12"
     },
     {
       "gender": "Boys",
