@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T12:23:18.713Z",
+  "generatedAt": "2026-12-17T12:47:26.328Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10171,
+  "count": 10175,
   "recruits": [
     {
       "gender": "Boys",
@@ -378,6 +378,18 @@
     {
       "gender": "Girls",
       "class": "2028",
+      "division": "D3",
+      "playerName": "Tess Beaudet",
+      "college": "Scranton",
+      "position": "Defense",
+      "clubTeam": "",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-06"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
       "division": "D1",
       "playerName": "Grace Anne Cunningham",
       "college": "Duquesne",
@@ -450,6 +462,18 @@
     {
       "gender": "Girls",
       "class": "2028",
+      "division": "D3",
+      "playerName": "Nella Biesiada",
+      "college": "William Smith",
+      "position": "Defense",
+      "clubTeam": "",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-05"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
       "division": "D1",
       "playerName": "Isabelle Jones",
       "college": "Detroit Mercy",
@@ -506,6 +530,18 @@
       "highSchool": "Colorado Academy",
       "state": "CO",
       "commitmentDate": "2026-12-05"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Lauren Connell",
+      "college": "California",
+      "position": "Goalie",
+      "clubTeam": "",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-04"
     },
     {
       "gender": "Girls",
@@ -890,6 +926,18 @@
       "highSchool": "H.B. Plant",
       "state": "FL",
       "commitmentDate": "2026-11-24"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Nora Boardman",
+      "college": "VCU",
+      "position": "Attack",
+      "clubTeam": "Freestyle 2028",
+      "highSchool": "Mount Paran Christian",
+      "state": "GA",
+      "commitmentDate": "2026-11-23"
     },
     {
       "gender": "Boys",
