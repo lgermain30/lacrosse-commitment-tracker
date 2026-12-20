@@ -2,6 +2,66 @@
   "recruits": [
     {
       "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Seamus Twomey",
+      "college": "Scranton",
+      "position": "Attack",
+      "clubTeam": "Brotherhood 2028",
+      "highSchool": "Bergen Catholic",
+      "state": "NJ",
+      "commitmentDate": "2026-12-18"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D2",
+      "playerName": "Sam Peabody",
+      "college": "Saint Anselm",
+      "position": "Defense",
+      "clubTeam": "",
+      "highSchool": "Bridgewater-Raynham",
+      "state": "MA",
+      "commitmentDate": "2026-12-18"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Sean McCarthy",
+      "college": "Merrimack",
+      "position": "Middie",
+      "clubTeam": "",
+      "highSchool": "Christian Brothers Academy",
+      "state": "NJ",
+      "commitmentDate": "2026-12-17"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Ryan Brindley",
+      "college": "Scranton",
+      "position": "Middie",
+      "clubTeam": "Mad Dog Atlantic Black 2028",
+      "highSchool": "West Essex Regional",
+      "state": "NJ",
+      "commitmentDate": "2026-12-15"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D2",
+      "playerName": "Dom Chavis",
+      "college": "Palm Beach Atlantic",
+      "position": "LSM",
+      "clubTeam": "FCA MD 2028",
+      "highSchool": "Calvert Hall",
+      "state": "MD",
+      "commitmentDate": "2026-12-14"
+    },
+    {
+      "gender": "Boys",
       "class": "2027",
       "division": "D3",
       "playerName": "Noah Gatch",
