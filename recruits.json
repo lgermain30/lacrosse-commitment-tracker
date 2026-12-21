@@ -1,8 +1,32 @@
 {
-  "generatedAt": "2026-12-20T12:20:35.958Z",
+  "generatedAt": "2026-12-21T12:21:23.417Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10189,
+  "count": 10191,
   "recruits": [
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Cole Little",
+      "college": "Stony Brook",
+      "position": "Middie",
+      "clubTeam": "",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-20"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Chase Grizzle",
+      "college": "Salisbury",
+      "position": "Middie",
+      "clubTeam": "Annapolis Hawks 2028 Green",
+      "highSchool": "Archbishop Spalding",
+      "state": "MD",
+      "commitmentDate": "2026-12-20"
+    },
     {
       "gender": "Boys",
       "class": "2028",
