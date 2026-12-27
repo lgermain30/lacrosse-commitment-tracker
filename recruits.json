@@ -1,8 +1,68 @@
 {
-  "generatedAt": "2026-12-27T12:19:04.240Z",
+  "generatedAt": "2026-12-27T12:26:28.502Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10213,
+  "count": 10218,
   "recruits": [
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Jimmy Murphy",
+      "college": "Franklin & Marshall",
+      "position": "Defense",
+      "clubTeam": "4Leaf 2028 Army",
+      "highSchool": "Holderness",
+      "state": "NH",
+      "commitmentDate": "2026-12-24"
+    },
+    {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D1",
+      "playerName": "Danny Lally",
+      "college": "UMBC",
+      "position": "Middie",
+      "clubTeam": "Baltimore Crabs 2027",
+      "highSchool": "Loyola Blakefield",
+      "state": "MD",
+      "commitmentDate": "2026-12-24"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Luke Stoller",
+      "college": "Dickinson",
+      "position": "SSDM",
+      "clubTeam": "",
+      "highSchool": "Culver Academy Prep",
+      "state": "IN",
+      "commitmentDate": "2026-12-23"
+    },
+    {
+      "gender": "Boys",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "William Stoller",
+      "college": "Dickinson",
+      "position": "Attack",
+      "clubTeam": "",
+      "highSchool": "Culver Academy Prep",
+      "state": "IN",
+      "commitmentDate": "2026-12-23"
+    },
+    {
+      "gender": "Boys",
+      "class": "2027",
+      "division": "D1",
+      "playerName": "Nolan Sanderson",
+      "college": "Jacksonville",
+      "position": "Middie",
+      "clubTeam": "",
+      "highSchool": "Hill Academy",
+      "state": "ON",
+      "commitmentDate": "2026-12-23"
+    },
     {
       "gender": "Boys",
       "class": "2028",
