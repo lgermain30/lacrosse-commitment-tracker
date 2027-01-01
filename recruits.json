@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T16:24:26.974Z",
+  "generatedAt": "2027-01-01T16:25:37.998Z",
   "source": "https://public.clublacrosse.org/commitments/Dashboard/gender-with-player",
-  "count": 10223,
+  "count": 10228,
   "recruits": [
     {
       "gender": "Girls",
@@ -280,6 +280,18 @@
       "commitmentDate": "2026-12-20"
     },
     {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Addison Loffredo",
+      "college": "Carthage",
+      "position": "Middie",
+      "clubTeam": "",
+      "highSchool": "Village Christian",
+      "state": "CA",
+      "commitmentDate": "2026-12-19"
+    },
+    {
       "gender": "Boys",
       "class": "2028",
       "division": "D1",
@@ -532,6 +544,18 @@
       "commitmentDate": "2026-12-16"
     },
     {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
+      "playerName": "Ella Cho",
+      "college": "Le Moyne",
+      "position": "Middie",
+      "clubTeam": "Lakeshore 2028",
+      "highSchool": "Downers Grove Co-Op",
+      "state": "IL",
+      "commitmentDate": "2026-12-15"
+    },
+    {
       "gender": "Boys",
       "class": "2028",
       "division": "D3",
@@ -751,6 +775,18 @@
       "gender": "Girls",
       "class": "2028",
       "division": "D1",
+      "playerName": "Leanna Cassidy",
+      "college": "Rider",
+      "position": "Attack",
+      "clubTeam": "315 Elite 2028",
+      "highSchool": "Baldwinsville",
+      "state": "NY",
+      "commitmentDate": "2026-12-11"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D1",
       "playerName": "Kiley Barry",
       "college": "Lindenwood",
       "position": "Attack",
@@ -890,6 +926,18 @@
       "highSchool": "Arapahoe",
       "state": "CO",
       "commitmentDate": "2026-12-08"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D3",
+      "playerName": "Stella Phillips",
+      "college": "Denison",
+      "position": "Attack",
+      "clubTeam": "",
+      "highSchool": "",
+      "state": "",
+      "commitmentDate": "2026-12-07"
     },
     {
       "gender": "Girls",
@@ -1934,6 +1982,18 @@
       "highSchool": "Paul VI",
       "state": "VA",
       "commitmentDate": "2026-11-17"
+    },
+    {
+      "gender": "Girls",
+      "class": "2028",
+      "division": "D2",
+      "playerName": "Reese Halliday",
+      "college": "Embry-Riddle",
+      "position": "Attack",
+      "clubTeam": "Yellow Jackets 2028 Ramos",
+      "highSchool": "Patchogue-Medford",
+      "state": "NY",
+      "commitmentDate": "2026-11-16"
     },
     {
       "gender": "Girls",
